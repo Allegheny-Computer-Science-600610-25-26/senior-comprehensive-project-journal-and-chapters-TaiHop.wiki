@@ -6,7 +6,15 @@ Welcome to the senior-comprehensive-project-journal-and-chapters-TaiHop wiki!
 - Oct 22 Met with Professor Obc
   -  talked about potential ways my project could in regards to what i should write about and how to find articles more efficiently
 
-- Oct 31 Met with professor Obc
-  - 
+- Oct 24 
+  - 2 useful articles found Data pipeline quality: Influencing factors, root causes of data-related issues, and processing problem areas for developers 
+    and Trends in real-time artificial intelligence methods in sports: a systematic review 
 
-- Nov 
+- Oct 30
+  - Looked into transferring my project to uv for ease of use for consumer
+
+- Oct 31 Met with professor Obc
+  - talked about chapters and project goals
+- Dec 9
+  - Finished chapter 1 and finishing up chapter 2 for my comp
+ 
