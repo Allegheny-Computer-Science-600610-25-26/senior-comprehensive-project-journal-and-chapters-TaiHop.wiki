@@ -1,41 +1,43 @@
 Welcome to the senior-comprehensive-project-journal-and-chapters-TaiHop wiki!
 
-- Oct 3 Met with Professor Obc and Professor Kapfhammer
+10/3 Met with Professor Obc and Professor Kapfhammer
   - Helped me with separation of my motivation for creating this project, more so on the lines of how to word it correctly
 
-- Oct 22 Met with Professor Obc
+10/22 Met with Professor Obc
   -  talked about potential ways my project could in regards to what i should write about and how to find articles more efficiently
 
-- Oct 24 
+10/24 
   - 2 useful articles found Data pipeline quality: Influencing factors, root causes of data-related issues, and processing problem areas for developers 
     and Trends in real-time artificial intelligence methods in sports: a systematic review 
 
-- Oct 30
+10/30
   - Looked into transferring my project to uv for ease of use for consumer
 
-- Oct 31 Met with professor Obc
+10/31 Met with professor Obc
   - talked about chapters and project goals
-- Dec 9
+
+12/9
   - Finished chapter 1 and finishing up chapter 2 for my comp
+
 1/13
-Moved code to UV and made a streamlit search interface that outputs a graph
+- Moved code to UV and made a streamlit search interface that outputs a graph
 
 1/14
-Started a new repo That utilizes streamlit, plan on making it my final repo as this one will be cleaner and easier to understand
+- Started a new repo That utilizes streamlit, plan on making it my final repo as this one will be cleaner and easier to understand
 [TaiHop/DataSeekr](https://github.com/TaiHop/DataSeekr)
 
 1/16
-Met with OBC to help with redundancies within code
+- Met with OBC to help with redundancies within code
 
 1/21
-Working on getting database correct (scraping then storing correctly)
+- Working on getting database correct (scraping then storing correctly)
  
 1/22
-Worked on getting chapter 1 and 2 completed fully
+- Worked on getting chapter 1 and 2 completed fully
 
 1/23
-Met With OBC and talked about shortening the scope to just allegheny as the pac website has bots in place to prevent rapid scraping . Furthering the approach to adding more later on such as different teams and sports
+- Met With OBC and talked about shortening the scope to just allegheny as the pac website has bots in place to prevent rapid scraping . Furthering the approach to adding more later on such as different teams and sports
 
 1/25
-Got my .tool to point when it scrapes all sites I want it to while also saving it to a database. Using the db browser suggested by professor obc I have the correct schemas to be imported into the database. Moving on to switching out my old repo with a new one. Along with this I also have to update readme as instructions have changed.
+- Got my .tool to point when it scrapes all sites I want it to while also saving it to a database. Using the db browser suggested by professor obc I have the correct schemas to be imported into the database. Moving on to switching out my old repo with a new one. Along with this I also have to update readme as instructions have changed.
  
